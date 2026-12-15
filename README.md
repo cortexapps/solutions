@@ -14,7 +14,7 @@ Tools, scripts and examples from the Cortex Solutions Engineering team that **cu
 
 Use one folder per tool or example, grouped by area, for example `importers/`, `ci/`, `scaffolders/` or `examples/`. Every tool needs a README that a customer can follow without help from Cortex.
 
-[`specs/`](specs/) holds reference specs and skills for AI coding agents, starting with a spec for writing Cortex Workflows.
+[`agent-skills/`](agent-skills/) holds reference specs and skills for AI coding agents, starting with a spec for writing Cortex Workflows.
 
 ## Publishing checklist
 
